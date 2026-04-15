@@ -1,0 +1,15 @@
+C:\Users\koste\projects\ThreadMinSharp\Lab3_Subnets\bin\Debug\net9.0\Lab3_Subnets.exe
+C:\Users\koste\projects\ThreadMinSharp\Lab3_Subnets\bin\Debug\net9.0\Lab3_Subnets.deps.json
+C:\Users\koste\projects\ThreadMinSharp\Lab3_Subnets\bin\Debug\net9.0\Lab3_Subnets.runtimeconfig.json
+C:\Users\koste\projects\ThreadMinSharp\Lab3_Subnets\bin\Debug\net9.0\Lab3_Subnets.dll
+C:\Users\koste\projects\ThreadMinSharp\Lab3_Subnets\bin\Debug\net9.0\Lab3_Subnets.pdb
+C:\Users\koste\projects\ThreadMinSharp\Lab3_Subnets\obj\Debug\net9.0\Lab3_Subnets.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\koste\projects\ThreadMinSharp\Lab3_Subnets\obj\Debug\net9.0\Lab3_Subnets.AssemblyInfoInputs.cache
+C:\Users\koste\projects\ThreadMinSharp\Lab3_Subnets\obj\Debug\net9.0\Lab3_Subnets.AssemblyInfo.cs
+C:\Users\koste\projects\ThreadMinSharp\Lab3_Subnets\obj\Debug\net9.0\Lab3_Subnets.csproj.CoreCompileInputs.cache
+C:\Users\koste\projects\ThreadMinSharp\Lab3_Subnets\obj\Debug\net9.0\Lab3_Subnets.sourcelink.json
+C:\Users\koste\projects\ThreadMinSharp\Lab3_Subnets\obj\Debug\net9.0\Lab3_Subnets.dll
+C:\Users\koste\projects\ThreadMinSharp\Lab3_Subnets\obj\Debug\net9.0\refint\Lab3_Subnets.dll
+C:\Users\koste\projects\ThreadMinSharp\Lab3_Subnets\obj\Debug\net9.0\Lab3_Subnets.pdb
+C:\Users\koste\projects\ThreadMinSharp\Lab3_Subnets\obj\Debug\net9.0\Lab3_Subnets.genruntimeconfig.cache
+C:\Users\koste\projects\ThreadMinSharp\Lab3_Subnets\obj\Debug\net9.0\ref\Lab3_Subnets.dll
